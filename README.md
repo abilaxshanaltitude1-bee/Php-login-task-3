@@ -23,7 +23,7 @@ A procedural PHP and MySQLi user registration and login system built with XAMPP,
 - Logout process: 
 
 ## Screencast Demo
-- Video link: *(paste Google Drive or Loom link)*
+- Video link: (https://drive.google.com/file/d/10TdlQSFWzfvKNsWWw89NqfVJ3mc-Drt5/view?usp=sharing)
 
 ## Reference Tutorial
 - [How To Create A Login System In PHP For Beginners](https://www.youtube.com/watch?v=gCo6JqGMi30)
