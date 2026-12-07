@@ -16,11 +16,11 @@ A procedural PHP and MySQLi user registration and login system built with XAMPP,
 5. Visit `http://localhost/php-login-task03/register.php` in your browser.
 
 ## Screenshots
-- Database & `users` table: *(add image path or link)*
-- Register page: *(add image path or link)*
-- Login page: *(add image path or link)*
-- Successful login (`welcome.php`): *(add image path or link)*
-- Logout process: *(add image path or link)*
+- Database & `users` table: 
+- Register page: 
+- Login page: 
+- Successful login (`welcome.php`): 
+- Logout process: 
 
 ## Screencast Demo
 - Video link: *(paste Google Drive or Loom link)*
